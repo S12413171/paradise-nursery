@@ -1,7 +1,10 @@
 import React from "react";
+import { Routes, Route } from "react-router-dom";
+import ProductList from "./ProductList";
+import AboutUs from "./AboutUs";
 import "./App.css";
 
-function App() {
+function LandingPage() {
   return (
     <div className="landing-page">
       <div className="landing-overlay"></div>
@@ -18,6 +21,16 @@ function App() {
         </a>
       </div>
     </div>
+  );
+}
+
+function App() {
+  return (
+    <Routes>
+      <Route path="/" element={<LandingPage />} />
+      <Route path="/plants" element={<ProductList />} />
+      <Route path="/about" element={<AboutUs />} />
+    </Routes>
   );
 }
 
