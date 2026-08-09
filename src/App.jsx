@@ -2,6 +2,7 @@ import React from "react";
 import { Routes, Route } from "react-router-dom";
 import ProductList from "./ProductList";
 import AboutUs from "./AboutUs";
+import CartItem from "./CartItem";
 import "./App.css";
 
 function LandingPage() {
@@ -28,7 +29,11 @@ function App() {
   return (
     <Routes>
       <Route path="/" element={<LandingPage />} />
+
       <Route path="/plants" element={<ProductList />} />
+
+      <Route path="/cart" element={<CartItem />} />
+
       <Route path="/about" element={<AboutUs />} />
     </Routes>
   );
